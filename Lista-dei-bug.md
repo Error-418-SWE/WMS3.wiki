@@ -24,3 +24,13 @@ La lista dei bug è riferita all'[ultima versione rilasciata](https://github.com
 4. includi l'importazione di prodotti o scaffali da database.
 
 - Ticket: https://error418swe.atlassian.net/browse/WMS-143?atlOrigin=eyJpIjoiNmQwYmI1N2RhNWIxNGNmMzkyZGUzNjg2YzBiOTVkMTAiLCJwIjoiaiJ9
+
+#### Contenuto clippato nel pannello Impostazioni per viewport < 768px
+- Severità: Bassa
+- Componente: UI del sistema, ambiente visualizzazione piano 3D, barra laterale impostazioni
+- Riproducibilità:
+1. crea un piano rettangolare o personalizzato;
+2. apri il pannello impostazioni;
+3. diminuisci la viewport finché il suo valore è inferiore a 768px;
+
+- Ticket: https://error418swe.atlassian.net/browse/WMS-161?atlOrigin=eyJpIjoiN2I2NzExMWY0NTEwNDgyZWI3NzA4Mjc0YjAyM2Y1MTMiLCJwIjoiaiJ9
