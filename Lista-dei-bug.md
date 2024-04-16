@@ -1,4 +1,5 @@
 La lista dei bug del software WMS3 riporta i seguenti dati:
+- Nome: nome dalla task Jira associata all'errore;
 - Severità:
   - Critico: impedisce completamente l'utilizzo del software o provoca una grave perdita di dati;
   - Alto: compromette la funzionalità principale del software o causa una significativa perdita di dati;
@@ -13,7 +14,13 @@ La lista dei bug è riferita all'[ultima versione rilasciata](https://github.com
 ***
 
 ### Bug
-- Severità
-- Componente
-- Riproducibilità
-Ticket
+#### Non appare alcun errore di importazione se il database non è contattabile
+- Severità: Bassa
+- Componente: Form di creazione piano
+- Riproducibilità:
+1. avvia il container wms3-app;
+2. non avviare il container wms3-postgres;
+3. compila il form di creazione del piano rettangolare o personalizzato;
+4. includi l'importazione di prodotti o scaffali da database.
+
+- Ticket: https://error418swe.atlassian.net/browse/WMS-143?atlOrigin=eyJpIjoiNmQwYmI1N2RhNWIxNGNmMzkyZGUzNjg2YzBiOTVkMTAiLCJwIjoiaiJ9
