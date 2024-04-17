@@ -15,8 +15,8 @@ La lista dei bug è riferita all'[ultima versione rilasciata](https://github.com
 
 ### Bug
 #### Non appare alcun errore di importazione se il database non è contattabile
-- Severità: Bassa
-- Componente: Form di creazione piano
+- Severità: Bassa;
+- Componente: Form di creazione piano;
 - Riproducibilità:
 1. avvia il container wms3-app;
 2. non avviare il container wms3-postgres;
@@ -26,11 +26,21 @@ La lista dei bug è riferita all'[ultima versione rilasciata](https://github.com
 - Ticket: https://error418swe.atlassian.net/browse/WMS-143?atlOrigin=eyJpIjoiNmQwYmI1N2RhNWIxNGNmMzkyZGUzNjg2YzBiOTVkMTAiLCJwIjoiaiJ9
 
 #### Contenuto clippato nel pannello Impostazioni per viewport < 768px
-- Severità: Bassa
-- Componente: UI del sistema, ambiente visualizzazione piano 3D, barra laterale impostazioni
+- Severità: Bassa;
+- Componente: UI del sistema, ambiente visualizzazione piano 3D, barra laterale impostazioni;
 - Riproducibilità:
 1. crea un piano rettangolare o personalizzato;
 2. apri il pannello impostazioni;
 3. diminuisci la viewport finché il suo valore è inferiore a 768px;
 
 - Ticket: https://error418swe.atlassian.net/browse/WMS-161?atlOrigin=eyJpIjoiN2I2NzExMWY0NTEwNDgyZWI3NzA4Mjc0YjAyM2Y1MTMiLCJwIjoiaiJ9
+
+#### Errore visualizzazione valori dimensionali zone
+- Severità: Bassa;
+- Componente: barra laterale ispezione zona;
+- Riproducibilità:
+1. crea un piano rettangolare o personalizzato;
+2. utilizzando il database fornito dal gruppo, apri il pannello di ispezione zona;
+3. premi il pulsante di ispezione della zona con id 1;
+
+- Ticket: https://error418swe.atlassian.net/browse/WMS-163?atlOrigin=eyJpIjoiYzYxNTkzYWU1MjE5NDNkMGE5N2E0YjliOWFkN2MwNDYiLCJwIjoiaiJ9
