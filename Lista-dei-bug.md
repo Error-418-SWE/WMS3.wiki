@@ -54,3 +54,13 @@ La lista dei bug è riferita all'[ultima versione rilasciata](https://github.com
 3. a volte, spostando la zona in una posizione adiacente ad un altra zona causa una compenetrazione;
 
 - Ticket: https://error418swe.atlassian.net/browse/WMS-164?atlOrigin=eyJpIjoiNWI5N2IxMjUzODljNGU4MDk5MTljZGQ3NTliYjM1Y2MiLCJwIjoiaiJ9
+
+#### Viene permesso il posizionamento delle zone fuori dal piano
+- Severità: Bassa;
+- Componente: ambiente 3D;
+- Riproducibilità:
+1. crea un piano rettangolare o personalizzato;
+2. crea una zona;
+3. spostando la zona al limite del piano viene permesso lo spostamento della zona completamente o parzialmente fuori dal piano;
+
+- Ticket: https://error418swe.atlassian.net/browse/WMS-165?atlOrigin=eyJpIjoiMWI4NTg3OWYyNzgwNDhjZGJkMDM5NTRkOWQxZjMwZmYiLCJwIjoiaiJ9
