@@ -44,3 +44,13 @@ La lista dei bug è riferita all'[ultima versione rilasciata](https://github.com
 3. premi il pulsante di ispezione della zona con id 1;
 
 - Ticket: https://error418swe.atlassian.net/browse/WMS-163?atlOrigin=eyJpIjoiYzYxNTkzYWU1MjE5NDNkMGE5N2E0YjliOWFkN2MwNDYiLCJwIjoiaiJ9
+
+#### A volte viene permesso il riposizionamento di una zona in aree non libere
+- Severità: Media;
+- Componente: ambiente 3D;
+- Riproducibilità:
+1. crea un piano rettangolare o personalizzato;
+2. crea due o più zone;
+3. a volte, spostando la zona in una posizione adiacente ad un altra zona causa una compenetrazione;
+
+- Ticket: https://error418swe.atlassian.net/browse/WMS-164?atlOrigin=eyJpIjoiNWI5N2IxMjUzODljNGU4MDk5MTljZGQ3NTliYjM1Y2MiLCJwIjoiaiJ9
